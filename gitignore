@@ -1,0 +1,17 @@
+# your private data: never upload these
+Jarvis Memory/
+config.json
+*.db
+*.wav
+
+# downloaded models and engines (too big, and not yours to redistribute)
+*.onnx
+*.onnx.json
+stockfish*/
+stockfish*.exe
+
+# python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
